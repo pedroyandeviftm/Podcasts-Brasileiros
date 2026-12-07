@@ -51,15 +51,19 @@ Cada registro possui os seguintes campos:
 
 | Campo | Tipo | Descrição |
 |---|---|---|
-| `id` | Number | Identificador do podcast |
-| `nome` | String | Nome do podcast |
-| `categoria` | String | Categoria do conteúdo |
-| `ano` | Number | Ano de início |
-| `ativo` | Boolean | Indica se o podcast está ativo |
-| `tags` | Array | Palavras-chave relacionadas |
-| `local` | Object | Informações de localização |
-| `local.cidade` | String | Cidade |
-| `local.estado` | String | Estado |
+| `id` | Number | Identificador único do podcast. |
+| `nome` | String | Nome do podcast. |
+| `categoria` | String | Categoria principal do conteúdo. |
+| `ano` | Number | Ano de início do podcast. |
+| `ativo` | Boolean | Indica se o podcast continua ativo. |
+| `tags` | Array de String | Palavras-chave relacionadas ao podcast. |
+| `local` | Object | Objeto com informações de localização. |
+| `local.cidade` | String | Cidade de origem ou localização informada. |
+| `local.estado` | String | Sigla do estado. |
+| `imagem` | String (URL) | Endereço da imagem de divulgação do podcast. |
+| `alt` | String | Texto alternativo da imagem para acessibilidade. |
+| `descricao` | String | Resumo breve sobre o podcast. |
+| `detalhes` | String | Descrição ampliada com informações adicionais sobre o programa. |
 
 ---
 
