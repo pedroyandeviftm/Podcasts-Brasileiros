@@ -91,7 +91,7 @@ Foram implementadas técnicas de otimização para mecanismos de busca:
 | Best Practices | 100 |
 | SEO | 100 |
 
-![Lighthouse index](imagens/print_Linghthouse_index.png)
+![Lighthouse index](imagens/print_Lighthouse_index.png)
 
 ### Teste Lighthouse — flow
 
@@ -102,7 +102,7 @@ Foram implementadas técnicas de otimização para mecanismos de busca:
 | Best Practices | 100 |
 | SEO | 100 |
 
-![Lighthouse flow](imagens/print_Linghthouse_flow.png)
+![Lighthouse flow](imagens/print_Lighthouse_flow.png)
 
 ### Teste Lighthouse — catálogo
 
@@ -113,7 +113,7 @@ Foram implementadas técnicas de otimização para mecanismos de busca:
 | Best Practices | 100 |
 | SEO | 100 |
 
-![Lighthouse catálogo](imagens/print_Linghthouse_catalogo.png)
+![Lighthouse catálogo](imagens/print_Lighthouse_catalogo.png)
 ---
 
 ## Atividade 3 — Catálogo dinâmico em JSON
