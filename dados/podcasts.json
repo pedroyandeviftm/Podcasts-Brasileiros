@@ -1,3 +1,4 @@
+
 [
   {
     "id": 1,
@@ -5,17 +6,13 @@
     "categoria": "entrevistas",
     "ano": 2018,
     "ativo": true,
-    "tags": [
-      "entrevista",
-      "cultura",
-      "conversa"
-    ],
+    "tags": ["entrevista", "cultura", "conversa"],
     "local": {
       "cidade": "São Paulo",
       "estado": "SP"
     },
-    "imagem": "imagens/flow-capa.webp",
-    "alt": "Estúdio do Flow Podcast preparado para uma gravação",
+    "imagem": "https://podcast-images-prod.radio-assets.com/1200/flow-podcast4.jpeg?version=d5e7abd4f066f535df70a0b370a09aba02c0ee2a",
+    "alt": "Logo do Flow Podcast",
     "descricao": "Entrevistas e conversas longas com convidados de diferentes áreas.",
     "detalhes": "Formato de bate-papo com conversas sobre cultura, tecnologia, entretenimento e atualidades."
   },
@@ -25,17 +22,13 @@
     "categoria": "entretenimento",
     "ano": 2020,
     "ativo": true,
-    "tags": [
-      "entrevista",
-      "cultura pop",
-      "humor"
-    ],
+    "tags": ["entrevista", "cultura pop", "humor"],
     "local": {
       "cidade": "São Paulo",
       "estado": "SP"
     },
-    "imagem": "imagens/podpah.svg",
-    "alt": "Identidade visual do podcast Podpah",
+    "imagem": "https://i0.wp.com/assets.propmark.com.br/uploads/2021/11/Podpah-15.jpg?resize=2048%2C1448&ssl=1",
+    "alt": "Imagem de divulgação do podcast Podpah",
     "descricao": "Podcast brasileiro de entrevistas e entretenimento apresentado por Igão e Mítico.",
     "detalhes": "Conversas descontraídas com artistas, influenciadores, músicos e personalidades de diferentes áreas."
   },
@@ -45,17 +38,13 @@
     "categoria": "entrevistas",
     "ano": 2020,
     "ativo": true,
-    "tags": [
-      "entrevista",
-      "conhecimento",
-      "cultura"
-    ],
+    "tags": ["entrevista", "conhecimento", "cultura"],
     "local": {
       "cidade": "São Paulo",
       "estado": "SP"
     },
-    "imagem": "imagens/inteligencia-ltda.svg",
-    "alt": "Identidade visual do podcast Inteligência Ltda.",
+    "imagem": "https://cdn.omunicipio.com.br/2022/04/rogeriovilela-1200x630-c-default.jpg",
+    "alt": "Imagem de divulgação do Inteligência Ltda.",
     "descricao": "Podcast de entrevistas apresentado por Rogério Vilela.",
     "detalhes": "Conversas com convidados de diferentes áreas, abordando ciência, história, comportamento, cultura e experiências pessoais."
   },
@@ -65,18 +54,142 @@
     "categoria": "histórias",
     "ano": 2020,
     "ativo": true,
-    "tags": [
-      "histórias reais",
-      "relacionamentos",
-      "humor"
-    ],
+    "tags": ["histórias reais", "relacionamentos", "humor"],
     "local": {
       "cidade": "São Paulo",
       "estado": "SP"
     },
-    "imagem": "imagens/nao-inviabilize.svg",
-    "alt": "Identidade visual do podcast Não Inviabilize",
+    "imagem": "https://m.media-amazon.com/images/S/dmp-catalog-images-prod/images/dc37fff7-56b5-4e68-aeee-5f6f16ec6a49/dc37fff7-56b5-4e68-aeee-5f6f16ec6a49--1141633930.jpg",
+    "alt": "Logo do podcast Não Inviabilize",
     "descricao": "Podcast brasileiro apresentado por Déia Freitas, conhecido por contar histórias enviadas pelo público.",
     "detalhes": "Narrativas sobre relacionamentos, situações cotidianas e experiências pessoais, com diferentes quadros e histórias da audiência."
+  },
+  {
+    "id": 5,
+    "nome": "Mamilos",
+    "categoria": "entrevistas",
+    "ano": 2014,
+    "ativo": true,
+    "tags": ["debate", "sociedade", "comportamento"],
+    "local": {
+      "cidade": "São Paulo",
+      "estado": "SP"
+    },
+    "imagem": "https://static-1.ivoox.com/canales/8/e/2/a/8e2a722f40d858ab5106d247bb0b7016_XXL.jpg",
+    "alt": "Capa do podcast Mamilos",
+    "descricao": "Podcast brasileiro que promove conversas e debates sobre temas sociais e culturais.",
+    "detalhes": "Apresentado por Juliana Wallauer e Cris Bartis, aborda assuntos atuais por meio de diferentes perspectivas e conversas com especialistas."
+  },
+  {
+    "id": 6,
+    "nome": "Café da Manhã",
+    "categoria": "jornalismo",
+    "ano": 2019,
+    "ativo": true,
+    "tags": ["notícias", "jornalismo", "atualidades"],
+    "local": {
+      "cidade": "São Paulo",
+      "estado": "SP"
+    },
+    "imagem": "https://files.zinecultural.com/Repositorio/Upload/S3/mlib-uploads/full/ca-5f203ead3a3a2.jpg",
+    "alt": "Capa do podcast Café da Manhã",
+    "descricao": "Podcast jornalístico produzido pela Folha de S.Paulo.",
+    "detalhes": "Apresenta notícias e análises sobre os principais acontecimentos do Brasil e do mundo."
+  },
+  {
+    "id": 7,
+    "nome": "Foro de Teresina",
+    "categoria": "jornalismo",
+    "ano": 2018,
+    "ativo": true,
+    "tags": ["política", "análise", "Brasil"],
+    "local": {
+      "cidade": "São Paulo",
+      "estado": "SP"
+    },
+    "imagem": "https://megaphone.imgix.net/podcasts/427ca306-0e5a-11f1-8f64-23252e977f25/image/a549074bc5d7f5ccfde8fec8e212be43.png?auto=format%2Ccompress&fit=crop&ixlib=rails-4.3.1&max-h=3000&max-w=3000",
+    "alt": "Capa do podcast Foro de Teresina",
+    "descricao": "Podcast de análise política da revista piauí.",
+    "detalhes": "Debates e análises sobre política brasileira, acontecimentos recentes e os bastidores do poder."
+  },
+  {
+    "id": 8,
+    "nome": "Ciência Suja",
+    "categoria": "ciência",
+    "ano": 2022,
+    "ativo": true,
+    "tags": ["ciência", "investigação", "saúde pública"],
+    "local": {
+      "cidade": "São Paulo",
+      "estado": "SP"
+    },
+    "imagem": "https://static.wixstatic.com/media/1c9bb4_003821dd9a244d338a7b0f95f0a9709f~mv2.png/v1/fill/w_1000%2Ch_564%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01/1c9bb4_003821dd9a244d338a7b0f95f0a9709f~mv2.png",
+    "alt": "Logo do podcast Ciência Suja",
+    "descricao": "Podcast brasileiro sobre fraudes, controvérsias e problemas relacionados à ciência.",
+    "detalhes": "Investiga histórias reais envolvendo desinformação científica, interesses econômicos e impactos na saúde pública."
+  },
+  {
+    "id": 9,
+    "nome": "Projeto Humanos",
+    "categoria": "documentário",
+    "ano": 2015,
+    "ativo": true,
+    "tags": ["documentário", "investigação", "narrativa"],
+    "local": {
+      "cidade": "Curitiba",
+      "estado": "PR"
+    },
+    "imagem": "https://selecoes.ig.com.br/media/uploads/legacy/a/b/50a08e456b887902308cb6fe83332d0ea3ab7663.jpg",
+    "alt": "Identidade visual do podcast Projeto Humanos",
+    "descricao": "Podcast brasileiro de não ficção narrativa criado por Ivan Mizanzuk.",
+    "detalhes": "Produções documentais que investigam histórias reais por meio de entrevistas, pesquisas e narrativas aprofundadas."
+  },
+  {
+    "id": 10,
+    "nome": "Modus Operandi",
+    "categoria": "true crime",
+    "ano": 2020,
+    "ativo": true,
+    "tags": ["true crime", "investigação", "casos reais"],
+    "local": {
+      "cidade": "Brasil",
+      "estado": "BR"
+    },
+    "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/04/3c/d1/043cd1cb-c40e-92f6-0ccf-27d5166ec8ff/mza_3991121079867196983.jpg/1200x1200bf.webp",
+    "alt": "Capa do podcast Modus Operandi",
+    "descricao": "Podcast brasileiro apresentado por Carol Moreira e Mabê Bonafé.",
+    "detalhes": "Aborda crimes reais, investigações criminais e histórias que marcaram diferentes épocas."
+  },
+  {
+    "id": 11,
+    "nome": "Medo e Delírio em Brasília",
+    "categoria": "política",
+    "ano": 2020,
+    "ativo": true,
+    "tags": ["política", "humor", "atualidades"],
+    "local": {
+      "cidade": "Brasília",
+      "estado": "DF"
+    },
+    "imagem": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/13/52/78/1352781f-450b-277b-8197-c4bbdee09e32/mza_7750582131290757040.jpg/1200x1200bf-60.jpg",
+    "alt": "Capa do podcast Medo e Delírio em Brasília",
+    "descricao": "Podcast brasileiro de comentário político produzido pela Central 3.",
+    "detalhes": "Apresenta análises e comentários sobre a política brasileira com humor, crítica e linguagem descontraída."
+  },
+  {
+    "id": 12,
+    "nome": "Xadrez Verbal",
+    "categoria": "jornalismo",
+    "ano": 2013,
+    "ativo": true,
+    "tags": ["geopolítica", "história", "relações internacionais"],
+    "local": {
+      "cidade": "Brasil",
+      "estado": "BR"
+    },
+    "imagem": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/b8df405575c283471536faeeb40ccc82.jpg",
+    "alt": "Imagem de capa do podcast Xadrez Verbal",
+    "descricao": "Podcast brasileiro sobre política internacional e geopolítica.",
+    "detalhes": "Analisa acontecimentos internacionais, história, diplomacia e relações entre países."
   }
 ]

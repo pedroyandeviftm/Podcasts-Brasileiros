@@ -57,7 +57,6 @@ Cada registro possui os seguintes campos:
 | `ano` | Number | Ano de início |
 | `ativo` | Boolean | Indica se o podcast está ativo |
 | `tags` | Array | Palavras-chave relacionadas |
-| `apresentadores` | Array | Lista de apresentadores |
 | `local` | Object | Informações de localização |
 | `local.cidade` | String | Cidade |
 | `local.estado` | String | Estado |
