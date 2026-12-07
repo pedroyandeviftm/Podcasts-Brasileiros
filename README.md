@@ -1,54 +1,210 @@
-# Podcasts Brasileiros — Atividades 1, 2, 3 e 4
+# Podcasts Brasileiros
 
-Projeto acadêmico da disciplina **Linguagem de Script para Web — 2026**, IFTM — Campus Uberaba Parque Tecnológico.
+Projeto desenvolvido para a disciplina **Linguagem de Script para Web**, do curso de Análise e Desenvolvimento de Sistemas do Instituto Federal do Triângulo Mineiro (IFTM) — Campus Uberaba Parque Tecnológico.
 
-## Publicação
-- Site: https://pedroyandeviftm.github.io/Podcasts-Brasileiros/
-- Repositório: https://github.com/pedroyandeviftm/Podcasts-Brasileiros
+O site apresenta um catálogo de podcasts brasileiros, permitindo consultar informações, pesquisar, filtrar, ordenar e favoritar podcasts.
 
-## Páginas
-- `index.html`: apresentação semântica do tema e destaques.
-- `catalogo.html`: catálogo dinâmico com busca, filtro por select e botões, ordenação, resumo, favoritos e detalhes em `<dialog>`.
-- `flow.html`: página editorial dedicada ao Flow Podcast.
-- `contato.html`: formulário de indicação com validação por atributos.
+---
 
-## Atividade 3 — dados JSON
-O arquivo `dados/podcasts.json` contém 12 registros. Cada podcast possui:
-- `id` (number): identificador numérico;
-- `nome` (string): nome do programa;
-- `categoria` (string): categoria usada nos filtros;
-- `ano` (number): ano de início indicado para o programa;
-- `ativo` (boolean): indicador de atividade no catálogo;
-- `tags` (array de strings): assuntos relacionados;
-- `local` (object): objeto aninhado com `cidade` e `estado`;
-- `imagem` (string): caminho da imagem;
-- `alt` (string): texto alternativo;
-- `descricao` e `detalhes` (strings): textos de apresentação.
+## Demonstração do projeto
 
-O catálogo usa `fetch` + `async/await`, verifica `resposta.ok`, trata erros, cria elementos a partir de `<template>` e preenche dados com `textContent`. Busca, filtro, ordenação e resumo com `reduce` reagem aos filtros. Favoritos são serializados com `JSON.stringify` e recuperados com `JSON.parse` no `localStorage`.
+**Site publicado:** https://pedroyandeviftm.github.io/Podcasts-Brasileiros/
+
+---
+
+## Tecnologias utilizadas
+
+- HTML5
+- CSS3
+- JavaScript
+- JSON
+- Fetch API
+- LocalStorage
+- Schema.org (JSON-LD)
+
+---
+
+## Funcionalidades
+
+- Página inicial com apresentação do projeto.
+- Catálogo dinâmico de podcasts.
+- Carregamento dos dados por meio de arquivo JSON.
+- Busca de podcasts por texto.
+- Filtro por categoria.
+- Ordenação dos resultados.
+- Resumo estatístico atualizado conforme os filtros.
+- Sistema de favoritos com persistência no LocalStorage.
+- Página de detalhes de podcast.
+- Formulário de contato com validação.
+- Layout responsivo.
+- Alternância entre tema claro e escuro.
+
+---
+
+## Estrutura dos dados JSON
+
+Os podcasts são armazenados em um arquivo JSON separado da estrutura HTML.
+
+Arquivo: `dados/podcasts.json`
+
+Cada registro possui os seguintes campos:
+
+| Campo | Tipo | Descrição |
+|---|---|---|
+| `id` | Number | Identificador do podcast |
+| `nome` | String | Nome do podcast |
+| `categoria` | String | Categoria do conteúdo |
+| `ano` | Number | Ano de início |
+| `ativo` | Boolean | Indica se o podcast está ativo |
+| `tags` | Array | Palavras-chave relacionadas |
+| `apresentadores` | Array | Lista de apresentadores |
+| `local` | Object | Informações de localização |
+| `local.cidade` | String | Cidade |
+| `local.estado` | String | Estado |
+
+---
 
 ## Atividade 2 — SEO
-Metadados próprios por página, canonical, Open Graph, imagem social 1200 × 630, favicon SVG, JSON-LD, `robots.txt`, `sitemap.xml`, imagens com `alt` e dimensões. Consulte `SEO.md` para palavras-chave, decisões e tabela de medições Lighthouse.
 
-## Atividade 4 — integração e atributos
-- Menu responsivo com `aria-expanded`, `aria-controls` e `hidden`.
-- Página atual indicada por `aria-current="page"`.
-- Tema claro/escuro com variáveis CSS, `data-tema` e persistência no `localStorage`.
-- Cards com atributos `data-*`; filtros usam `dataset` e `classList`.
-- `<dialog>` atualiza imagem com `setAttribute` para `src` e `alt`.
-- Formulário com `required`, `pattern`, `min`, `minlength`, `aria-invalid` e mensagens `aria-live`.
-- HTML, CSS e JavaScript separados, sem `onclick` ou estilos inline.
-- Funcionalidade extra: favoritos persistentes no catálogo.
+Foram implementadas técnicas de otimização para mecanismos de busca:
 
-## Executar localmente
-O `fetch()` não funciona abrindo HTML diretamente por `file://`. Use a extensão Live Server do VS Code ou outro servidor HTTP local. No GitHub Pages, o site é servido por HTTP/HTTPS.
+- Títulos e descrições individuais por página.
+- URL canônica.
+- Metadados Open Graph.
+- Imagem para compartilhamento.
+- Favicon.
+- Dados estruturados com JSON-LD.
+- Arquivos `robots.txt` e `sitemap.xml`.
+- Links internos entre as páginas.
+- Imagens com textos alternativos.
 
-## Checklist antes da entrega
-1. Confirmar que o GitHub Pages está publicado e que o endereço abre sem 404.
-2. Testar menu, tema, busca, select, botões de categoria, ordenação, favoritos, diálogo e formulário em celular e desktop.
-3. Validar `dados/podcasts.json` em um validador JSON.
-4. Validar os dados estruturados em https://validator.schema.org/ e guardar captura de tela.
-5. Executar Lighthouse em modo Mobile nas páginas publicadas. Registrar os resultados reais em `SEO.md` e guardar os relatórios/capturas.
-6. Adicionar capturas de tela próprias do site ao README, conforme solicitado pelo professor.
+### Validação do Schema.org
 
-**Não foram atribuídas notas Lighthouse fictícias.** As pontuações dependem da execução no navegador e do ambiente de publicação.
+![Validação Schema.org](imagens/print_schema.png)
+
+### Teste Lighthouse — index
+
+| Categoria | Pontuação |
+|---|---|
+| Performance | 91 |
+| Accessibility | 100 |
+| Best Practices | 100 |
+| SEO | 100 |
+
+![Lighthouse index](imagens/print_Linghthouse_index.png)
+
+### Teste Lighthouse — flow
+
+| Categoria | Pontuação |
+|---|---|
+| Performance | 95 |
+| Accessibility | 100 |
+| Best Practices | 100 |
+| SEO | 100 |
+
+![Lighthouse flow](imagens/print_Linghthouse_flow.png)
+
+### Teste Lighthouse — catálogo
+
+| Categoria | Pontuação |
+|---|---|
+| Performance | 97 |
+| Accessibility | 100 |
+| Best Practices | 100 |
+| SEO | 100 |
+
+![Lighthouse catálogo](imagens/print_Linghthouse_catalogo.png)
+---
+
+## Atividade 3 — Catálogo dinâmico em JSON
+
+O catálogo utiliza um arquivo JSON próprio para armazenar os dados dos podcasts.
+
+O JavaScript realiza o carregamento utilizando `fetch()` e `async/await`, verificando a resposta HTTP e tratando possíveis erros.
+
+A renderização dos elementos utiliza estruturas HTML criadas a partir de templates e preenchidas com `textContent`, evitando inserir diretamente dados externos com `innerHTML`.
+
+Funcionalidades implementadas:
+
+- Busca textual.
+- Filtro de categorias gerado a partir dos dados.
+- Ordenação dos resultados.
+- Resumo estatístico com `reduce()`.
+- Favoritos armazenados com `JSON.stringify()` no `localStorage`.
+- Restauração dos favoritos ao abrir a página.
+- Mensagem para resultados não encontrados.
+- Contador acessível com `aria-live`.
+
+### Validação do arquivo JSON
+
+![Validação JSON](docs/prints/print_validacao_json.png)
+
+---
+
+## Atividade 4 — Integração e manipulação do DOM
+
+O projeto utiliza JavaScript para integrar as páginas e adicionar interatividade.
+
+Entre os recursos utilizados estão:
+
+- Manipulação de atributos HTML.
+- Utilização de `dataset`.
+- Manipulação de classes com `classList`.
+- Eventos de interação.
+- Navegação responsiva.
+- Manipulação do DOM.
+- Elementos de diálogo com `dialog`.
+- Validação de formulários.
+- Armazenamento de preferências no navegador.
+
+---
+
+## Como executar o projeto localmente
+
+1. Faça o download ou clone o repositório:
+
+   ```bash
+   git clone https://github.com/pedroyandeviftm/Podcasts-Brasileiros.git
+   ```
+
+2. Abra a pasta do projeto no Visual Studio Code.
+
+3. Instale a extensão Live Server.
+
+4. Abra o arquivo `index.html` com a opção **Open with Live Server**.
+
+5. Acesse o endereço local disponibilizado pelo Live Server.
+
+**Observação:** é necessário utilizar um servidor local para que o carregamento dos arquivos JSON com `fetch()` funcione corretamente.
+
+---
+
+## Organização do projeto
+
+```text
+Podcasts-Brasileiros/
+├── dados/
+│   └── podcasts.json
+├── imagens/
+├── scripts/
+│   └── app.js
+├── styles/
+├── index.html
+├── catalogo.html
+├── flow.html
+├── contato.html
+├── robots.txt
+├── sitemap.xml
+├── SEO.md
+└── README.md
+```
+
+---
+
+## Autor
+
+Projeto acadêmico desenvolvido para a disciplina Linguagem de Script para Web.
+
+**Curso:** Análise e Desenvolvimento de Sistemas  
+**Instituição:** Instituto Federal do Triângulo Mineiro — Campus Uberaba Parque Tecnológico  
+**Professor:** Dr. Ernani Viriato de Melo

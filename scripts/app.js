@@ -3,7 +3,7 @@ const btnMenu = document.querySelector("#btn-menu");
 const menu = document.querySelector("#menu");
 const btnTema = document.querySelector("#btn-tema");
 
-// O atributo hidden representa o estado real do menu em todas as larguras.
+
 if (btnMenu && menu) {
   btnMenu.addEventListener("click", () => {
     const aberto = btnMenu.getAttribute("aria-expanded") === "true";
@@ -145,7 +145,7 @@ if (lista) {
   carregar();
 }
 
-// Validação por atributos e mensagens acessíveis no formulário de indicação.
+
 const form = document.querySelector("#form-contato");
 form?.addEventListener("submit", evento => {
   evento.preventDefault();

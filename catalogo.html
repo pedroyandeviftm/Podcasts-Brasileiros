@@ -1,30 +1,167 @@
 <!doctype html>
 <html lang="pt-BR" data-tema="claro">
+
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Catálogo de Podcasts Brasileiros | Programas e categorias</title>
-<meta name="description" content="Explore podcasts brasileiros de entrevistas, jornalismo, humor, ciência e documentários. Pesquise, filtre e favorite programas.">
-<link rel="canonical" href="https://pedroyandeviftm.github.io/Podcasts-Brasileiros/catalogo.html">
-<meta name="theme-color" content="#171717">
-<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Podcasts Brasileiros">
-<meta property="og:title" content="Catálogo de Podcasts Brasileiros"><meta property="og:description" content="Pesquise e descubra podcasts brasileiros por categoria.">
-<meta property="og:url" content="https://pedroyandeviftm.github.io/Podcasts-Brasileiros/catalogo.html"><meta property="og:image" content="https://pedroyandeviftm.github.io/Podcasts-Brasileiros/imagens/flow-og.webp"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<link rel="icon" href="imagens/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles/site.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Catálogo de Podcasts Brasileiros","description":"Catálogo de programas brasileiros de áudio.","url":"https://pedroyandeviftm.github.io/Podcasts-Brasileiros/catalogo.html","inLanguage":"pt-BR"}</script>
-<script src="scripts/app.js" type="module"></script>
-</head><body>
-<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
-<header class="site-header"><p class="brand">PODCASTS BRASILEIROS</p><div class="header-actions"><button class="menu-toggle" id="btn-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button><button class="theme-toggle" id="btn-tema" type="button" aria-pressed="false">Tema escuro</button></div>
-<nav class="site-nav" id="menu" aria-label="Menu principal" hidden><ul><li><a href="index.html">Início</a></li><li><a href="catalogo.html" aria-current="page">Catálogo</a></li><li><a href="flow.html">Flow Podcast</a></li><li><a href="contato.html">Contato</a></li></ul></nav></header>
-<main id="conteudo"><section class="hero"><h1>Catálogo de podcasts</h1><p>Pesquise programas brasileiros, filtre por categoria, ordene os resultados e salve seus favoritos.</p></section>
-<section class="content-panel" aria-labelledby="controles-titulo"><h2 id="controles-titulo" class="section-title">Encontre seu próximo podcast</h2>
-<div class="catalog-controls"><label for="busca-podcast">Buscar por nome, descrição ou tag<input id="busca-podcast" type="search" placeholder="Ex.: ciência, entrevistas..."></label>
-<label for="categoria-podcast">Categoria<select id="categoria-podcast"><option value="todas">Todas as categorias</option></select></label>
-<label for="ordem-podcast">Ordenar por<select id="ordem-podcast"><option value="nome">Nome (A–Z)</option><option value="ano-recente">Ano (mais recente)</option><option value="ano-antigo">Ano (mais antigo)</option></select></label></div>
-<div class="filters" id="filtros-categoria" role="group" aria-label="Filtros rápidos por categoria"><button class="filter-button ativo" type="button" data-categoria="todas" aria-pressed="true">Todas</button></div>
-<label class="favorite-filter"><span><input id="somente-favoritos" type="checkbox" class="inline-control"> Mostrar somente meus favoritos</span></label>
-<p id="resumo-catalogo" class="catalog-summary" aria-live="polite">Carregando catálogo...</p></section>
-<section aria-labelledby="resultados-titulo"><h2 id="resultados-titulo" class="section-title">Programas</h2><div id="lista-podcasts" class="card-grid" aria-live="polite" aria-busy="true"></div><p id="estado-vazio" class="muted" hidden>Nenhum podcast encontrado para os filtros selecionados.</p></section>
-<template id="modelo-podcast"><article class="podcast-card"><img class="card-image" src="" alt="" width="900" height="500" loading="lazy"><div class="card-content"><h3 class="card-title"></h3><p class="card-description"></p><p class="card-meta"></p><p class="card-tags"></p><div class="card-actions"><button class="button" type="button" data-acao="detalhes">Ver detalhes</button><button class="button" type="button" data-acao="favorito" aria-pressed="false">Favoritar</button></div></div></article></template>
-<dialog id="detalhe" aria-labelledby="detalhe-titulo"><img src="imagens/flow-capa.webp" alt="Imagem do podcast selecionado" width="900" height="500"><h2 id="detalhe-titulo">Detalhes do podcast</h2><p data-descricao></p><p data-local></p><button class="button" type="button" data-fechar>Fechar</button></dialog>
-</main><footer class="site-footer"><p>Projeto acadêmico — Linguagem de Script para Web</p><p>Instituto Federal do Triângulo Mineiro — Campus Uberaba Parque Tecnológico</p><p><small>© 2026 Podcasts Brasileiros</small></p></footer></body></html>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Catálogo de Podcasts Brasileiros | Programas e categorias</title>
+
+    <meta name="description"
+        content="Explore Flow Podcast, Podpah, Inteligência Ltda. e Não Inviabilize. Pesquise, filtre e favorite os quatro programas.">
+
+    <link rel="canonical" href="https://pedroyandeviftm.github.io/Podcasts-Brasileiros/catalogo.html">
+    <meta name="theme-color" content="#171717">
+
+    <link rel="icon" href="imagens/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles/site.css">
+
+    <script src="scripts/app.js" type="module"></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="site-header">
+        <p class="brand">PODCASTS BRASILEIROS</p>
+
+        <div class="header-actions">
+            <button class="menu-toggle" id="btn-menu" type="button" aria-expanded="false"
+                aria-controls="menu">Menu</button>
+            <button class="theme-toggle" id="btn-tema" type="button" aria-pressed="false">Tema escuro</button>
+        </div>
+
+        <nav class="site-nav" id="menu" aria-label="Menu principal" hidden>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="catalogo.html" aria-current="page">Catálogo</a></li>
+                <li><a href="flow.html">Flow Podcast</a></li>
+                <li><a href="contato.html">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="conteudo">
+
+        <section class="hero">
+            <h1>Catálogo dos quatro podcasts</h1>
+            <p>Pesquise os quatro programas selecionados, filtre por categoria,
+                ordene os resultados e salve seus favoritos.</p>
+        </section>
+
+        <section class="content-panel" aria-labelledby="controles-titulo">
+
+            <h2 id="controles-titulo" class="section-title">
+                Encontre seu próximo podcast
+            </h2>
+
+            <div class="catalog-controls">
+
+                <label for="busca-podcast">
+                    Buscar por nome, descrição ou tag
+                    <input id="busca-podcast" type="search" placeholder="Ex.: ciência, entrevistas...">
+                </label>
+
+                <label for="categoria-podcast">
+                    Categoria
+                    <select id="categoria-podcast">
+                        <option value="todas">Todas as categorias</option>
+                    </select>
+                </label>
+
+                <label for="ordem-podcast">
+                    Ordenar por
+                    <select id="ordem-podcast">
+                        <option value="nome">Nome (A–Z)</option>
+                        <option value="ano-recente">Ano (mais recente)</option>
+                        <option value="ano-antigo">Ano (mais antigo)</option>
+                    </select>
+                </label>
+
+            </div>
+
+            <div class="filters" id="filtros-categoria" role="group" aria-label="Filtros rápidos por categoria">
+
+                <button class="filter-button ativo" type="button" data-categoria="todas" aria-pressed="true">
+                    Todas
+                </button>
+
+            </div>
+
+            <label class="favorite-filter">
+                <span>
+                    <input id="somente-favoritos" type="checkbox" class="inline-control">
+                    Mostrar somente meus favoritos
+                </span>
+            </label>
+
+            <p id="resumo-catalogo" class="catalog-summary" aria-live="polite">Carregando catálogo...</p>
+
+        </section>
+
+        <section aria-labelledby="resultados-titulo">
+
+            <h2 id="resultados-titulo" class="section-title">Programas</h2>
+
+            <div id="lista-podcasts" class="card-grid" aria-live="polite" aria-busy="true"></div>
+
+            <p id="estado-vazio" class="muted" hidden>
+                Nenhum podcast encontrado para os filtros selecionados.
+            </p>
+
+        </section>
+
+        <template id="modelo-podcast">
+            <article class="podcast-card">
+
+                <img class="card-image" src="" alt="" width="900" height="500" loading="lazy">
+
+                <div class="card-content">
+
+                    <h3 class="card-title"></h3>
+                    <p class="card-description"></p>
+                    <p class="card-meta"></p>
+                    <p class="card-tags"></p>
+
+                    <div class="card-actions">
+
+                        <button class="button" type="button" data-acao="detalhes">
+                            Ver detalhes
+                        </button>
+
+                        <button class="button" type="button" data-acao="favorito" aria-pressed="false">
+                            Favoritar
+                        </button>
+
+                    </div>
+                </div>
+            </article>
+        </template>
+
+        <dialog id="detalhe" aria-labelledby="detalhe-titulo">
+
+            <img src="imagens/flow-capa.webp" alt="Imagem do podcast selecionado" width="900" height="500">
+
+            <h2 id="detalhe-titulo">Detalhes do podcast</h2>
+
+            <p data-descricao></p>
+            <p data-local></p>
+
+            <button class="button" type="button" data-fechar>
+                Fechar
+            </button>
+
+        </dialog>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>Projeto acadêmico — Linguagem de Script para Web</p>
+        <p>Instituto Federal do Triângulo Mineiro — Campus Uberaba Parque Tecnológico</p>
+        <p><small>© 2026 Podcasts Brasileiros</small></p>
+    </footer>
+
+</body>
+
+</html>
