@@ -137,7 +137,7 @@ Funcionalidades implementadas:
 
 ### Validação do arquivo JSON
 
-![Validação JSON](docs/prints/print_validacao_json.png)
+![Validação JSON](imagens/print_validacao_json.png)
 
 ---
 
