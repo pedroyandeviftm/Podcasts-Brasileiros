@@ -3,14 +3,31 @@ const btnMenu = document.querySelector("#btn-menu");
 const menu = document.querySelector("#menu");
 const btnTema = document.querySelector("#btn-tema");
 
-
 if (btnMenu && menu) {
+  const desktop = window.matchMedia("(min-width: 761px)");
+
+  function atualizarMenu() {
+    if (desktop.matches) {
+      menu.hidden = false;
+      btnMenu.setAttribute("aria-expanded", "false");
+    } else {
+      menu.hidden = true;
+      btnMenu.setAttribute("aria-expanded", "false");
+    }
+  }
+
+  atualizarMenu();
+
+  desktop.addEventListener("change", atualizarMenu);
+
   btnMenu.addEventListener("click", () => {
-    const aberto = btnMenu.getAttribute("aria-expanded") === "true";
+    const aberto = !menu.hidden;
+
+    menu.hidden = aberto;
     btnMenu.setAttribute("aria-expanded", String(!aberto));
-    menu.toggleAttribute("hidden", aberto);
   });
 }
+
 function aplicarTema(tema) {
   raiz.dataset.tema = tema;
   btnTema?.setAttribute("aria-pressed", String(tema === "escuro"));

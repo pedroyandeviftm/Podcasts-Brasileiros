@@ -1,117 +1,163 @@
 <!doctype html>
 <html lang="pt-BR" data-tema="claro">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Podcasts Brasileiros | Início</title>
-<meta name="description" content="Conheça quatro podcasts brasileiros: Flow Podcast, Podpah, Inteligência Ltda. e Não Inviabilize.">
-<meta name="theme-color" content="#171717">
-<link rel="canonical" href="https://pedroyandeviftm.github.io/Podcasts-Brasileiros/">
-<link rel="icon" href="imagens/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="styles/site.css">
-<script src="scripts/app.js" type="module"></script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Podcasts Brasileiros | Início</title>
+  <meta name="description"
+    content="Conheça quatro podcasts brasileiros: Flow Podcast, Podpah, Inteligência Ltda. e Não Inviabilize.">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Podcasts Brasileiros">
+  <meta property="og:title" content="Podcasts Brasileiros | Conheça novos podcasts">
+  <meta property="og:description"
+    content="Explore podcasts brasileiros, conheça seus programas e descubra novos conteúdos.">
+  <meta property="og:url" content="https://pedroyandeviftm.github.io/Podcasts-Brasileiros/">
+  <meta property="og:image" content="https://pedroyandeviftm.github.io/Podcasts-Brasileiros/imagens/og-podcasts.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Podcasts Brasileiros — catálogo de programas">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Podcasts Brasileiros">
+  <meta name="twitter:description" content="Explore e conheça podcasts brasileiros.">
+  <meta name="twitter:image" content="https://pedroyandeviftm.github.io/Podcasts-Brasileiros/imagens/og-podcasts.jpg">
+
+  <meta name="theme-color" content="#171717">
+  <link rel="canonical" href="https://pedroyandeviftm.github.io/Podcasts-Brasileiros/">
+  <link rel="icon" href="imagens/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles/site.css">
+  <script src="scripts/app.js" type="module"></script>
+
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Podcasts Brasileiros",
+  "url": "https://pedroyandeviftm.github.io/Podcasts-Brasileiros/",
+  "description": "Catálogo de podcasts brasileiros para conhecer novos programas.",
+  "inLanguage": "pt-BR"
+}
+</script>
 </head>
 
 <body>
-<a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-<header class="site-header">
-  <p class="brand">PODCASTS BRASILEIROS</p>
 
-  <div class="header-actions">
-    <button class="menu-toggle" id="btn-menu" type="button"
-      aria-expanded="false" aria-controls="menu">Menu</button>
-    <button class="theme-toggle" id="btn-tema" type="button"
-      aria-pressed="false">Tema escuro</button>
-  </div>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      PODCASTS BRASILEIROS
+    </a>
 
-  <nav class="site-nav" id="menu" aria-label="Menu principal" hidden>
-    <ul>
-      <li><a href="index.html" aria-current="page">Início</a></li>
-      <li><a href="catalogo.html">Catálogo</a></li>
-      <li><a href="flow.html">Flow Podcast</a></li>
-      <li><a href="contato.html">Contato</a></li>
-    </ul>
-  </nav>
-</header>
+    <div class="header-actions">
+      <button class="menu-toggle" id="btn-menu" type="button" aria-expanded="false" aria-controls="menu">
+        Menu
+      </button>
 
-<main id="conteudo">
+    </div>
 
-<section class="hero">
-  <h1>Quatro podcasts brasileiros para conhecer</h1>
-  <p>Explore Flow Podcast, Podpah, Inteligência Ltda. e Não Inviabilize.</p>
-  <p>Uma seleção com quatro programas de entrevistas e histórias,
-  com informações sobre seus formatos e temas.</p>
-  <a class="button" href="catalogo.html">Explorar catálogo</a>
-</section>
+    <nav class="site-nav" id="menu" aria-label="Menu principal" hidden>
 
-<section aria-labelledby="destaques">
-  <h2 class="section-title" id="destaques">Podcasts em destaque</h2>
+      <ul>
+        <li>
+          <a href="index.html" aria-current="page">Início</a>
+        </li>
+        <li>
+          <a href="catalogo.html">Catálogo</a>
+        </li>
+        <li>
+          <a href="flow.html">Flow Podcast</a>
+        </li>
+        <li>
+          <a href="contato.html">Contato</a>
+        </li>
+      </ul>
+    </nav>
+    <button class="theme-toggle" id="btn-tema" type="button" aria-pressed="false">
+      Tema escuro
+    </button>
+  </header>
 
-  <div class="card-grid">
 
-    <article class="podcast-card">
-      <img src="imagens/flow-capa.webp"
-        alt="Estúdio do Flow Podcast" width="900" height="500">
-      <div class="card-content">
-        <h3>Flow Podcast</h3>
-        <p>Entrevistas e conversas longas com convidados de diferentes áreas.</p>
-        <a class="button" href="flow.html">Conhecer Flow</a>
+  <main id="conteudo">
+
+    <section class="hero">
+      <h1>Quatro podcasts brasileiros para conhecer</h1>
+      <p>Explore Flow Podcast, Podpah, Inteligência Ltda. e Não Inviabilize.</p>
+      <p>Uma seleção com quatro programas de entrevistas e histórias,
+        com informações sobre seus formatos e temas.</p>
+      <a class="button" href="catalogo.html">Explorar catálogo</a>
+    </section>
+
+    <section aria-labelledby="destaques">
+      <h2 class="section-title" id="destaques">Podcasts em destaque</h2>
+
+      <div class="card-grid">
+
+        <article class="podcast-card">
+          <img src="imagens/flow-capa.webp" alt="Estúdio do Flow Podcast" width="900" height="500">
+          <div class="card-content">
+            <h3>Flow Podcast</h3>
+            <p>Entrevistas e conversas longas com convidados de diferentes áreas.</p>
+            <a class="button" href="flow.html">Conhecer Flow</a>
+          </div>
+        </article>
+
+        <article class="podcast-card">
+          <img src="imagens/podpah.svg" alt="Capa do podcast Podpah" width="900" height="500">
+          <div class="card-content">
+            <h3>Podpah</h3>
+            <p>Conversas descontraídas com convidados da música, internet,
+              esporte e cultura.</p>
+            <a class="button" href="catalogo.html">Ver catálogo</a>
+          </div>
+        </article>
+
+        <article class="podcast-card">
+          <img src="imagens/inteligencia-ltda.svg" alt="Capa do podcast Inteligência Ltda." width="900" height="500">
+          <div class="card-content">
+            <h3>Inteligência Ltda.</h3>
+            <p>Entrevistas sobre cultura, ciência, comportamento e atualidades.</p>
+            <a class="button" href="catalogo.html">Ver catálogo</a>
+          </div>
+        </article>
+
+        <article class="podcast-card">
+          <img src="imagens/nao-inviabilize.svg" alt="Capa do podcast Não Inviabilize" width="900" height="500">
+          <div class="card-content">
+            <h3>Não Inviabilize</h3>
+            <p>Histórias reais e relatos enviados por ouvintes.</p>
+            <a class="button" href="catalogo.html">Ver catálogo</a>
+          </div>
+        </article>
+
       </div>
-    </article>
+    </section>
 
-    <article class="podcast-card">
-      <img src="imagens/podpah.svg"
-        alt="Capa do podcast Podpah" width="900" height="500">
-      <div class="card-content">
-        <h3>Podpah</h3>
-        <p>Conversas descontraídas com convidados da música, internet,
-        esporte e cultura.</p>
-        <a class="button" href="catalogo.html">Ver catálogo</a>
-      </div>
-    </article>
+    <section class="content-panel" aria-labelledby="sobre">
+      <h2 class="section-title" id="sobre">Sobre o projeto</h2>
+      <p>O site foi desenvolvido para apresentar quatro podcasts brasileiros.
+        A navegação reúne uma página inicial, um catálogo interativo,
+        uma página dedicada ao Flow Podcast e um formulário para indicação
+        de programas.</p>
+      <p>Última atualização:
+        <time datetime="2026-12-07">07/12/2026</time>.
+      </p>
+    </section>
 
-    <article class="podcast-card">
-      <img src="imagens/inteligencia-ltda.svg"
-        alt="Capa do podcast Inteligência Ltda." width="900" height="500">
-      <div class="card-content">
-        <h3>Inteligência Ltda.</h3>
-        <p>Entrevistas sobre cultura, ciência, comportamento e atualidades.</p>
-        <a class="button" href="catalogo.html">Ver catálogo</a>
-      </div>
-    </article>
+  </main>
 
-    <article class="podcast-card">
-      <img src="imagens/nao-inviabilize.svg"
-        alt="Capa do podcast Não Inviabilize" width="900" height="500">
-      <div class="card-content">
-        <h3>Não Inviabilize</h3>
-        <p>Histórias reais e relatos enviados por ouvintes.</p>
-        <a class="button" href="catalogo.html">Ver catálogo</a>
-      </div>
-    </article>
-
-  </div>
-</section>
-
-<section class="content-panel" aria-labelledby="sobre">
-  <h2 class="section-title" id="sobre">Sobre o projeto</h2>
-  <p>O site foi desenvolvido para apresentar quatro podcasts brasileiros.
-  A navegação reúne uma página inicial, um catálogo interativo,
-  uma página dedicada ao Flow Podcast e um formulário para indicação
-  de programas.</p>
-  <p>Última atualização:
-    <time datetime="2026-12-07">07/12/2026</time>.
-  </p>
-</section>
-
-</main>
-
-<footer class="site-footer">
-  <p>Projeto acadêmico — Linguagem de Script para Web</p>
-  <p>Instituto Federal do Triângulo Mineiro — Campus Uberaba Parque Tecnológico</p>
-  <p><small>© 2026 Podcasts Brasileiros</small></p>
-</footer>
+  <footer class="site-footer">
+    <p>Projeto acadêmico — Linguagem de Script para Web</p>
+    <p>Instituto Federal do Triângulo Mineiro — Campus Uberaba Parque Tecnológico</p>
+    <p><small>© 2026 Podcasts Brasileiros</small></p>
+  </footer>
 
 </body>
+
 </html>

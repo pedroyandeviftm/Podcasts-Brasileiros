@@ -10,6 +10,25 @@
   <meta name="description"
     content="Conheça o Flow Podcast, um dos quatro programas selecionados neste catálogo de podcasts brasileiros.">
 
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Podcasts Brasileiros">
+  <meta property="og:title" content="Flow Podcast | Podcasts Brasileiros">
+  <meta property="og:description"
+    content="Explore podcasts brasileiros, conheça seus programas e descubra novos conteúdos.">
+  <meta property="og:url" content="https://pedroyandeviftm.github.io/Podcasts-Brasileiros/flow.html">
+  <meta property="og:image" content="https://pedroyandeviftm.github.io/Podcasts-Brasileiros/imagens/og-podcasts.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Podcasts Brasileiros — catálogo de programas">
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Flow Podcast | Podcasts Brasileiros">
+  <meta name="twitter:description" content="Explore e conheça podcasts brasileiros.">
+  <meta name="twitter:image" content="https://pedroyandeviftm.github.io/Podcasts-Brasileiros/imagens/og-podcasts.jpg">
+
   <meta name="theme-color" content="#171717">
 
   <link rel="stylesheet" href="styles/site.css">
@@ -23,18 +42,15 @@
 
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-  <header class="site-header">
 
-    <p class="brand">PODCASTS BRASILEIROS</p>
+  <header class="site-header">
+    <a class="brand" href="index.html">
+      PODCASTS BRASILEIROS
+    </a>
 
     <div class="header-actions">
-
       <button class="menu-toggle" id="btn-menu" type="button" aria-expanded="false" aria-controls="menu">
         Menu
-      </button>
-
-      <button class="theme-toggle" id="btn-tema" type="button" aria-pressed="false">
-        Tema escuro
       </button>
 
     </div>
@@ -42,15 +58,25 @@
     <nav class="site-nav" id="menu" aria-label="Menu principal" hidden>
 
       <ul>
-        <li><a href="index.html">Início</a></li>
-        <li><a href="catalogo.html">Catálogo</a></li>
-        <li><a href="flow.html" aria-current="page">Flow Podcast</a></li>
-        <li><a href="contato.html">Contato</a></li>
+        <li>
+          <a href="index.html" aria-current="page">Início</a>
+        </li>
+        <li>
+          <a href="catalogo.html">Catálogo</a>
+        </li>
+        <li>
+          <a href="flow.html">Flow Podcast</a>
+        </li>
+        <li>
+          <a href="contato.html">Contato</a>
+        </li>
       </ul>
-
     </nav>
-
+    <button class="theme-toggle" id="btn-tema" type="button" aria-pressed="false">
+      Tema escuro
+    </button>
   </header>
+
 
   <main id="conteudo">
 

@@ -10,6 +10,25 @@
     <meta name="description"
         content="Explore Flow Podcast, Podpah, Inteligência Ltda. e Não Inviabilize. Pesquise, filtre e favorite os quatro programas.">
 
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:site_name" content="Podcasts Brasileiros">
+    <meta property="og:title" content="Catálogo de Podcasts Brasileiros">
+    <meta property="og:description"
+        content="Explore podcasts brasileiros, conheça seus programas e descubra novos conteúdos.">
+    <meta property="og:url" content="https://pedroyandeviftm.github.io/Podcasts-Brasileiros/catalogo">
+    <meta property="og:image" content="https://pedroyandeviftm.github.io/Podcasts-Brasileiros/imagens/og-podcasts.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Podcasts Brasileiros — catálogo de programas">
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Catálogo de Podcasts Brasileiros">
+    <meta name="twitter:description" content="Explore e conheça podcasts brasileiros.">
+    <meta name="twitter:image" content="https://pedroyandeviftm.github.io/Podcasts-Brasileiros/imagens/og-podcasts.jpg">
+
     <link rel="canonical" href="https://pedroyandeviftm.github.io/Podcasts-Brasileiros/catalogo.html">
     <meta name="theme-color" content="#171717">
 
@@ -17,30 +36,64 @@
     <link rel="stylesheet" href="styles/site.css">
 
     <script src="scripts/app.js" type="module"></script>
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  "name": "Catálogo de Podcasts Brasileiros",
+  "description": "Explore podcasts brasileiros e conheça seus programas.",
+  "url": "https://pedroyandeviftm.github.io/Podcasts-Brasileiros/catalogo.html",
+  "inLanguage": "pt-BR",
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Podcasts Brasileiros",
+    "url": "https://pedroyandeviftm.github.io/Podcasts-Brasileiros/"
+  }
+}
+</script>
+
 </head>
 
 <body>
 
     <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
+
     <header class="site-header">
-        <p class="brand">PODCASTS BRASILEIROS</p>
+        <a class="brand" href="index.html">
+            PODCASTS BRASILEIROS
+        </a>
 
         <div class="header-actions">
-            <button class="menu-toggle" id="btn-menu" type="button" aria-expanded="false"
-                aria-controls="menu">Menu</button>
-            <button class="theme-toggle" id="btn-tema" type="button" aria-pressed="false">Tema escuro</button>
+            <button class="menu-toggle" id="btn-menu" type="button" aria-expanded="false" aria-controls="menu">
+                Menu
+            </button>
+
         </div>
 
         <nav class="site-nav" id="menu" aria-label="Menu principal" hidden>
+
             <ul>
-                <li><a href="index.html">Início</a></li>
-                <li><a href="catalogo.html" aria-current="page">Catálogo</a></li>
-                <li><a href="flow.html">Flow Podcast</a></li>
-                <li><a href="contato.html">Contato</a></li>
+                <li>
+                    <a href="index.html" aria-current="page">Início</a>
+                </li>
+                <li>
+                    <a href="catalogo.html">Catálogo</a>
+                </li>
+                <li>
+                    <a href="flow.html">Flow Podcast</a>
+                </li>
+                <li>
+                    <a href="contato.html">Contato</a>
+                </li>
             </ul>
         </nav>
+        <button class="theme-toggle" id="btn-tema" type="button" aria-pressed="false">
+            Tema escuro
+        </button>
     </header>
+
 
     <main id="conteudo">
 
