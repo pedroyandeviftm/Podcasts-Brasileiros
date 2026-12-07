@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "nome": "Flow Podcast",
+    "categoria": "entrevistas",
+    "ano": 2018,
+    "ativo": true,
+    "tags": [
+      "entrevista",
+      "cultura",
+      "conversa"
+    ],
+    "local": {
+      "cidade": "São Paulo",
+      "estado": "SP"
+    },
+    "imagem": "imagens/flow-capa.webp",
+    "alt": "Estúdio do Flow Podcast preparado para uma gravação",
+    "descricao": "Entrevistas e conversas longas com convidados de diferentes áreas.",
+    "detalhes": "Formato de bate-papo com conversas sobre cultura, tecnologia, entretenimento e atualidades."
+  },
+  {
+    "id": 2,
+    "nome": "NerdCast",
+    "categoria": "entretenimento",
+    "ano": 2006,
+    "ativo": true,
+    "tags": [
+      "cultura pop",
+      "cinema",
+      "história"
+    ],
+    "local": {
+      "cidade": "Rio de Janeiro",
+      "estado": "RJ"
+    },
+    "imagem": "imagens/nerdcast.svg",
+    "alt": "Ilustração de fones de ouvido que representa o NerdCast",
+    "descricao": "Cultura pop, cinema, tecnologia, história e entretenimento.",
+    "detalhes": "Podcast do universo Jovem Nerd, com episódios sobre filmes, séries, ciência, história e tecnologia."
+  },
+  {
+    "id": 3,
+    "nome": "Café da Manhã",
+    "categoria": "jornalismo",
+    "ano": 2019,
+    "ativo": true,
+    "tags": [
+      "notícias",
+      "política",
+      "atualidades"
+    ],
+    "local": {
+      "cidade": "São Paulo",
+      "estado": "SP"
+    },
+    "imagem": "imagens/cafe-da-manha.svg",
+    "alt": "Ilustração de uma xícara de café e um jornal",
+    "descricao": "Podcast jornalístico com notícias e análise de assuntos atuais.",
+    "detalhes": "Programa jornalístico diário com contexto e análise de temas relevantes."
+  },
+  {
+    "id": 4,
+    "nome": "Mano a Mano",
+    "categoria": "entrevistas",
+    "ano": 2021,
+    "ativo": true,
+    "tags": [
+      "entrevista",
+      "sociedade",
+      "cultura"
+    ],
+    "local": {
+      "cidade": "São Paulo",
+      "estado": "SP"
+    },
+    "imagem": "imagens/mano-a-mano.svg",
+    "alt": "Ilustração de dois microfones representando uma conversa",
+    "descricao": "Conversas e entrevistas sobre sociedade, cultura e experiências.",
+    "detalhes": "Entrevistas que exploram trajetórias pessoais, cultura e questões sociais."
+  },
+  {
+    "id": 5,
+    "nome": "Não Inviabilize",
+    "categoria": "humor",
+    "ano": 2020,
+    "ativo": true,
+    "tags": [
+      "histórias",
+      "humor",
+      "relatos"
+    ],
+    "local": {
+      "cidade": "São Paulo",
+      "estado": "SP"
+    },
+    "imagem": "imagens/hero-microfone.svg",
+    "alt": "Ilustração de microfone em fundo minimalista",
+    "descricao": "Histórias narradas com humor, emoção e participação do público.",
+    "detalhes": "Podcast de histórias e relatos enviados por ouvintes, apresentados em quadros narrativos."
+  },
+  {
+    "id": 6,
+    "nome": "Projeto Humanos",
+    "categoria": "documentário",
+    "ano": 2015,
+    "ativo": true,
+    "tags": [
+      "documentário",
+      "investigação",
+      "narrativa"
+    ],
+    "local": {
+      "cidade": "Curitiba",
+      "estado": "PR"
+    },
+    "imagem": "imagens/flow-estudio.webp",
+    "alt": "Ambiente de gravação de podcast com equipamentos de áudio",
+    "descricao": "Série documental em áudio sobre histórias reais.",
+    "detalhes": "Podcast narrativo documental que investiga histórias reais em temporadas temáticas."
+  },
+  {
+    "id": 7,
+    "nome": "Foro de Teresina",
+    "categoria": "jornalismo",
+    "ano": 2018,
+    "ativo": true,
+    "tags": [
+      "política",
+      "análise",
+      "Brasil"
+    ],
+    "local": {
+      "cidade": "São Paulo",
+      "estado": "SP"
+    },
+    "imagem": "imagens/cafe-da-manha.svg",
+    "alt": "Ilustração de jornal e café",
+    "descricao": "Análise e debate sobre política brasileira.",
+    "detalhes": "Programa de análise política com debate sobre acontecimentos e instituições do Brasil."
+  },
+  {
+    "id": 8,
+    "nome": "Petit Journal",
+    "categoria": "jornalismo",
+    "ano": 2016,
+    "ativo": true,
+    "tags": [
+      "geopolítica",
+      "mundo",
+      "notícias"
+    ],
+    "local": {
+      "cidade": "Brasil",
+      "estado": "BR"
+    },
+    "imagem": "imagens/hero-microfone.svg",
+    "alt": "Ilustração de microfone para podcast",
+    "descricao": "Notícias e análises de política internacional.",
+    "detalhes": "Podcast de atualidades internacionais, geopolítica e relações entre países."
+  },
+  {
+    "id": 9,
+    "nome": "Mamilos",
+    "categoria": "entrevistas",
+    "ano": 2014,
+    "ativo": true,
+    "tags": [
+      "debate",
+      "sociedade",
+      "comportamento"
+    ],
+    "local": {
+      "cidade": "São Paulo",
+      "estado": "SP"
+    },
+    "imagem": "imagens/mano-a-mano.svg",
+    "alt": "Ilustração de microfones para conversa",
+    "descricao": "Conversas aprofundadas sobre temas sociais e comportamento.",
+    "detalhes": "Programa de conversas e debates sobre temas relevantes da sociedade."
+  },
+  {
+    "id": 10,
+    "nome": "Ciência Suja",
+    "categoria": "ciência",
+    "ano": 2022,
+    "ativo": true,
+    "tags": [
+      "ciência",
+      "investigação",
+      "saúde pública"
+    ],
+    "local": {
+      "cidade": "Brasil",
+      "estado": "BR"
+    },
+    "imagem": "imagens/nerdcast.svg",
+    "alt": "Ilustração de fones de ouvido",
+    "descricao": "Histórias sobre fraudes, controvérsias e desinformação científica.",
+    "detalhes": "Podcast narrativo que aborda casos em que a ciência foi distorcida ou usada de forma indevida."
+  },
+  {
+    "id": 11,
+    "nome": "Rádio Novelo Apresenta",
+    "categoria": "documentário",
+    "ano": 2022,
+    "ativo": true,
+    "tags": [
+      "reportagem",
+      "documentário",
+      "narrativa"
+    ],
+    "local": {
+      "cidade": "Rio de Janeiro",
+      "estado": "RJ"
+    },
+    "imagem": "imagens/flow-estudio.webp",
+    "alt": "Estúdio de gravação de podcast",
+    "descricao": "Reportagens e histórias documentais em áudio.",
+    "detalhes": "Série de narrativas jornalísticas e documentais produzidas em áudio."
+  },
+  {
+    "id": 12,
+    "nome": "Modus Operandi",
+    "categoria": "crime real",
+    "ano": 2020,
+    "ativo": true,
+    "tags": [
+      "true crime",
+      "investigação",
+      "história"
+    ],
+    "local": {
+      "cidade": "Brasil",
+      "estado": "BR"
+    },
+    "imagem": "imagens/hero-microfone.svg",
+    "alt": "Ilustração de microfone para podcast",
+    "descricao": "Podcast sobre histórias e casos de true crime.",
+    "detalhes": "Programa narrativo dedicado a casos criminais e investigação jornalística."
+  }
+]
